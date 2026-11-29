@@ -3,8 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <!-- Meta Pixel Code -->
-<script>
+ <script>try{if(localStorage.getItem('efs-marketing-consent')==='yes'){
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};
@@ -17,12 +16,7 @@ s.parentNode.insertBefore(t,s)}
 
 fbq('init', '1032014539564472');
 fbq('track', 'PageView');
-</script>
-<noscript>
-<img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1032014539564472&ev=PageView&noscript=1"/>
-</noscript>
-<!-- End Meta Pixel Code -->
+}}catch(e){}</script>
 <!-- ============ SEO ============ -->
 <title>Elite Fútbol Scouting | Programas Internacionales de Desarrollo para Futbolistas en España</title>
 <meta name="description" content="Elite Fútbol Scouting: organización internacional de desarrollo para futbolistas. Entrena, compite y desarrolla tu potencial en España con nuestra red de clubes profesionales colaboradores.">
@@ -641,7 +635,7 @@ footer{background:#0d0666;color:#aab4cc;padding:70px 0 0}
     </div>
     <div class="f-bottom">
       <span data-i18n="foot.copy">© 2026 Elite Fútbol Scouting. Todos los derechos reservados.</span>
-      <span><a href="#" data-i18n="foot.priv">Política de Privacidad</a> · <a href="#" data-i18n="foot.terms">Términos y Condiciones</a></span>
+      <span><a href="index.html#privacy-info" data-i18n="foot.priv">Política de Privacidad</a> · <a href="index.html#terms-info" data-i18n="foot.terms">Términos y Condiciones</a></span>
     </div>
   </div>
 </footer>
@@ -805,6 +799,7 @@ document.querySelectorAll('[data-i18n-html]').forEach((el,i)=>{el.dataset.k='h'+
 document.querySelectorAll('[data-i18n-ph]').forEach((el,i)=>{el.dataset.k='p'+i;ES['p'+i]=el.placeholder});
 function setLang(l){
   currentLang=l;
+  try{sessionStorage.setItem('efs-language',l)}catch(e){}
   document.documentElement.lang=l;
   document.title=META[l].title;
   document.querySelector('meta[name="description"]').setAttribute('content',META[l].desc);
@@ -822,6 +817,7 @@ function setLang(l){
 }
 document.getElementById('btnES').addEventListener('click',()=>setLang('es'));
 document.getElementById('btnEN').addEventListener('click',()=>setLang('en'));
+try{if(sessionStorage.getItem('efs-language')==='en')setLang('en')}catch(e){}
 </script>
 </body>
 </html>
