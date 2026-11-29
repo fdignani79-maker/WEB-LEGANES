@@ -314,7 +314,7 @@ footer{background:#0d0666;color:#aab4cc;padding:70px 0 0}
   .burger{width:34px;flex:none}
   .burger span{width:24px}
 }
-#servicios .club-card{display:flex;flex-direction:column;align-items:center;gap:12px}#servicios .club-card .btn{margin-top:auto}#servicios .h2{margin-bottom:28px}.journey-choices{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}#institution-request form{display:grid;gap:14px}#institution-request label{display:grid;gap:6px}#institution-request input,#institution-request textarea,#institution-request select{width:100%;padding:12px;border:1px solid #aeb8d0;border-radius:8px;background:#fff;color:#172040;font:inherit}#player-request,#institution-request{scroll-margin-top:110px}@media(min-width:1000px){.nav-links{gap:12px}.nav-links a{font-size:13px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1!important;transform:none!important}}</style>
+#servicios .club-card{display:flex;flex-direction:column;align-items:center;gap:12px}#servicios .club-card .btn{margin-top:auto}#servicios .h2{margin-bottom:28px}.journey-choices{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}#institution-request form{display:grid;gap:14px}#institution-request label{display:grid;gap:6px}#institution-request input,#institution-request textarea,#institution-request select{width:100%;padding:12px;border:1px solid #aeb8d0;border-radius:8px;background:#fff;color:#172040;font:inherit}#player-request,#institution-request{scroll-margin-top:110px}@media(min-width:1000px){.nav-links{gap:12px}.nav-links a{font-size:13px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1!important;transform:none!important}}#servicios .audience{color:var(--gold-2);font-size:13px;font-weight:600;margin-top:auto}#servicios .club-card .btn{margin-top:8px;white-space:normal;text-align:center}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:4px}section[id]{scroll-margin-top:90px}@media(max-width:1100px){.nav-links a{white-space:normal;text-align:center}.nav-links{padding:80px 20px 30px;overflow-y:auto;gap:20px}}</style>
 </head>
 <body>
 <!-- ================= NAV ================= -->
@@ -355,7 +355,7 @@ footer{background:#0d0666;color:#aab4cc;padding:70px 0 0}
     </div>
   </div>
 </header>
-<section class="section dark" id="servicios"><div class="wrap"><div class="reveal"><h2 class="h2" data-i18n="pathways.title">Tres caminos para crecer en el fútbol</h2></div><div class="grid clubs-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px"><div class="club-card reveal"><h3 data-i18n="pathways.p">Programas internacionales</h3><p data-i18n="pathways.pd">Entrena y desarrolla tu potencial en España con nuestra red de clubes profesionales.</p><a class="btn btn-gold" href="#clubes" data-i18n="pathways.go">Conocer más</a></div><div class="club-card reveal"><h3>Fútbol Performance Experience</h3><p data-i18n="pathways.f">Experiencias de entrenamiento, formación y competición en distintos países.</p><a class="btn btn-gold" href="#performance" data-i18n="pathways.go">Conocer más</a></div><div class="club-card reveal"><h3>EFS International Academy Partners</h3><p data-i18n="pathways.a">Colaboración institucional para academias, escuelas y clubes internacionales.</p><a class="btn btn-gold" href="#partners" data-i18n="pathways.go">Conocer más</a></div></div></div></section>
+<section class="section dark" id="servicios"><div class="wrap"><div class="reveal"><h2 class="h2" data-i18n="pathways.title">Tres caminos para crecer en el fútbol</h2></div><div class="grid clubs-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px"><div class="club-card reveal"><h3 data-i18n="pathways.p">Programas internacionales</h3><p data-i18n="pathways.pd">Entrena y desarrolla tu potencial en España con nuestra red de clubes profesionales.</p><div class="audience" data-i18n="audience.player">Para futbolistas y familias</div><a class="btn btn-gold" href="#clubes" data-i18n="audience.pcta">Explorar clubes y programas</a></div><div class="club-card reveal"><h3>Fútbol Performance Experience</h3><p data-i18n="pathways.f">Experiencias de entrenamiento, formación y competición en distintos países.</p><div class="audience" data-i18n="audience.host">Para organizadores y entidades deportivas</div><a class="btn btn-gold" href="#performance" data-i18n="audience.fcta">Descubrir experiencias</a></div><div class="club-card reveal"><h3>EFS International Academy Partners</h3><p data-i18n="pathways.a">Colaboración institucional para academias, escuelas y clubes internacionales.</p><div class="audience" data-i18n="audience.academy">Para academias, escuelas y clubes</div><a class="btn btn-gold" href="#partners" data-i18n="audience.acta">Conocer la colaboración</a></div></div></div></section>
 
 <!-- ================= TICKER ================= -->
 <div class="ticker" aria-hidden="true">
@@ -721,8 +721,7 @@ footer{background:#0d0666;color:#aab4cc;padding:70px 0 0}
         <h4 data-i18n="foot.links">Enlaces</h4>
         <ul>
           <li><a href="#home" data-i18n="nav.home">Inicio</a></li>
-          <li><a href="#clubes" data-i18n="nav.clubs">Red de Clubes</a></li>
-          <li><a href="#clubes" data-i18n="nav.programs">Programas</a></li>
+          <li><a href="#clubes" data-i18n="pathways.p">Programas internacionales</a></li>
           <li><a href="#partners">Partners</a></li>
 <li><a href="#performance">Fútbol Performance Experience</a></li>
 <li><a href="#jugadores" data-i18n="nav.players">Jugadores</a></li>
@@ -844,6 +843,12 @@ const EN={
 'journey.msg':"Tell us about your project or enquiry",
 'journey.note':"Your email app will open with the prepared enquiry. Nothing is sent automatically.",
 'journey.paid':"Paid development programs. These are not selection trials and do not guarantee a signing.",
+'audience.player':"For players and families",
+'audience.host':"For organizers and sports organizations",
+'audience.academy':"For academies, schools and clubs",
+'audience.pcta':"Explore clubs and programs",
+'audience.fcta':"Discover experiences",
+'audience.acta':"Explore partnerships",
 'nav.sub':'International Development','nav.home':'Home','nav.clubs':'Club Network','nav.about':'About Us','nav.programs':'Programs','nav.players':'Players','nav.apply':'Contact Us',
 'hero.tag':'International Development Organization',
 'hero.title':'Live an <em>international football experience</em> in Spain',
@@ -944,10 +949,10 @@ const EN={
 'foot.copy':'© 2026 Elite Fútbol Scouting. All rights reserved.','foot.priv':'Privacy Policy','foot.terms':'Terms & Conditions'
 };
 const META={
-es:{title:'Elite Fútbol Scouting | Programas Internacionales de Desarrollo para Futbolistas en España',
-    desc:'Elite Fútbol Scouting: organización internacional de desarrollo para futbolistas. Entrena, compite y desarrolla tu potencial en España con nuestra red de clubes profesionales colaboradores.'},
-en:{title:'Elite Fútbol Scouting | International Development Programs for Footballers in Spain',
-    desc:'Elite Fútbol Scouting: an international development organization for footballers. Train, compete and develop your potential in Spain with our network of professional partner clubs.'}
+es:{title:'Elite Fútbol Scouting | Programas, Experiencias Internacionales y Partners',
+    desc:'Elite Fútbol Scouting: programas de desarrollo futbolístico en España, Fútbol Performance Experience y colaboración internacional con academias y clubes.'},
+en:{title:'Elite Fútbol Scouting | International Programs, Experiences and Partners',
+    desc:'Elite Fútbol Scouting: football development programs in Spain, Fútbol Performance Experience and international academy partnerships.'}
 };
 let currentLang='es';
 const ES={};
