@@ -314,7 +314,7 @@ footer{background:#0d0666;color:#aab4cc;padding:70px 0 0}
   .burger{width:34px;flex:none}
   .burger span{width:24px}
 }
-#servicios .club-card{display:flex;flex-direction:column;align-items:center;gap:12px}#servicios .club-card .btn{margin-top:auto}#servicios .h2{margin-bottom:28px}.journey-choices{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}#institution-request form{display:grid;gap:14px}#institution-request label{display:grid;gap:6px}#institution-request input,#institution-request textarea,#institution-request select{width:100%;padding:12px;border:1px solid #aeb8d0;border-radius:8px;background:#fff;color:#172040;font:inherit}#player-request,#institution-request{scroll-margin-top:110px}@media(min-width:1000px){.nav-links{gap:12px}.nav-links a{font-size:13px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1!important;transform:none!important}}#servicios .audience{color:var(--gold-2);font-size:13px;font-weight:600;margin-top:auto}#servicios .club-card .btn{margin-top:8px;white-space:normal;text-align:center}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:4px}section[id]{scroll-margin-top:90px}@media(max-width:1100px){.nav-links a{white-space:normal;text-align:center}.nav-links{padding:80px 20px 30px;overflow-y:auto;gap:20px}}</style>
+#servicios .club-card{display:flex;flex-direction:column;align-items:center;gap:12px}#servicios .club-card .btn{margin-top:auto}#servicios .h2{margin-bottom:28px}.journey-choices{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}#institution-request form{display:grid;gap:14px}#institution-request label{display:grid;gap:6px}#institution-request input,#institution-request textarea,#institution-request select{width:100%;padding:12px;border:1px solid #aeb8d0;border-radius:8px;background:#fff;color:#172040;font:inherit}#player-request,#institution-request{scroll-margin-top:110px}@media(min-width:1000px){.nav-links{gap:12px}.nav-links a{font-size:13px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1!important;transform:none!important}}#servicios .audience{color:var(--gold-2);font-size:13px;font-weight:600;margin-top:auto}#servicios .club-card .btn{margin-top:8px;white-space:normal;text-align:center}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:4px}section[id]{scroll-margin-top:90px}@media(max-width:1100px){.nav-links a{white-space:normal;text-align:center}.nav-links{padding:80px 20px 30px;overflow-y:auto;gap:20px}}#legal-info{padding:24px 0}#legal-info details{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.15);scroll-margin-top:100px}#legal-info summary{cursor:pointer;color:var(--gold-2)}#legal-info p{margin-top:12px;max-width:850px}</style>
 </head>
 <body>
 <!-- ================= NAV ================= -->
@@ -344,7 +344,7 @@ footer{background:#0d0666;color:#aab4cc;padding:70px 0 0}
     <h1 data-i18n-html="hero.title">Vive una <em>experiencia internacional</em> de fútbol en España</h1>
     <p data-i18n="hero.sub">Programas de desarrollo para futbolistas de todo el mundo, en colaboración con una red de clubes profesionales españoles. Entrena, compite y desarrolla tu potencial en España.</p>
     <div class="hero-btns">
-      <a href="#clubes" class="btn btn-gold" data-i18n="hero.b1">Ver Programas</a>
+      <a href="#servicios" class="btn btn-gold" data-i18n="review.explore" data-efs-action="explore_services">Descubre nuestros servicios</a>
       <a href="#contacto" class="btn btn-ghost" data-i18n="hero.b2">Solicitar Información</a>
     </div>
     <div class="hero-stats">
@@ -702,7 +702,7 @@ footer{background:#0d0666;color:#aab4cc;padding:70px 0 0}
 </section>
 
 <!-- ================= FOOTER ================= -->
-<footer>
+<section class="section dark" id="legal-info"><div class="wrap"><details id="privacy-info"><summary data-i18n="review.privacy">Información de privacidad</summary><p data-i18n="review.privacybody">Si tienes preguntas sobre el tratamiento de tus datos o deseas ejercer tus derechos, contacta con Elite Fútbol Scouting en info@elitefutbolscouting.com. La política completa está pendiente de revisión antes de la publicación definitiva.</p></details><details id="terms-info"><summary data-i18n="review.terms">Información sobre los programas</summary><p data-i18n="review.termsbody">Los programas deportivos son de pago y no garantizan un fichaje. Las condiciones específicas de participación, servicios y pagos se comunicarán antes de formalizar la inscripción.</p></details></div></section><footer>
   <div class="wrap">
     <div class="f-grid">
       <div>
@@ -750,7 +750,7 @@ footer{background:#0d0666;color:#aab4cc;padding:70px 0 0}
     </div>
     <div class="f-bottom">
       <span data-i18n="foot.copy">© 2026 Elite Fútbol Scouting. Todos los derechos reservados.</span>
-      <span><a href="#" data-i18n="foot.priv">Política de Privacidad</a> · <a href="#" data-i18n="foot.terms">Términos y Condiciones</a></span>
+      <span><a href="#privacy-info" data-i18n="foot.priv">Política de Privacidad</a> · <a href="#terms-info" data-i18n="foot.terms">Términos y Condiciones</a></span>
     </div>
   </div>
 </footer>
@@ -849,6 +849,11 @@ const EN={
 'audience.pcta':"Explore clubs and programs",
 'audience.fcta':"Discover experiences",
 'audience.acta':"Explore partnerships",
+'review.explore':"Explore our services",
+'review.privacy':"Privacy information",
+'review.privacybody':"For questions about how your data is handled or to exercise your rights, contact Elite Fútbol Scouting at info@elitefutbolscouting.com. The full policy is pending review before final publication.",
+'review.terms':"Program information",
+'review.termsbody':"Sports programs are paid and do not guarantee a signing. Specific participation, service and payment terms will be provided before enrollment.",
 'nav.sub':'International Development','nav.home':'Home','nav.clubs':'Club Network','nav.about':'About Us','nav.programs':'Programs','nav.players':'Players','nav.apply':'Contact Us',
 'hero.tag':'International Development Organization',
 'hero.title':'Live an <em>international football experience</em> in Spain',
@@ -979,5 +984,5 @@ function setLang(l){
 document.getElementById('btnES').addEventListener('click',()=>setLang('es'));
 document.getElementById('btnEN').addEventListener('click',()=>setLang('en'));
 </script>
-<script>(function(){const f=document.getElementById('efs-institution');if(!f)return;document.querySelectorAll('[data-kind]').forEach(a=>a.addEventListener('click',()=>{f.elements.kind.value=a.dataset.kind}));function track(action){if(typeof window.gtag==='function')window.gtag('event','efs_interest',{service:action});}document.querySelectorAll('[data-efs-action]').forEach(a=>a.addEventListener('click',()=>track(a.dataset.efsAction)));f.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(f);const subject=d.get('kind')==='academy'?'EFS International Academy Partners':'Fútbol Performance Experience';const body=[subject,...['name','country','org','msg'].map(k=>String(d.get(k)||''))].join('\n\n');track(d.get('kind')+'_email_intent');location.href='mailto:info@elitefutbolscouting.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);});})();</script></body>
+<script>(function(){const f=document.getElementById('efs-institution');if(!f)return;document.querySelectorAll('[data-kind]').forEach(a=>a.addEventListener('click',()=>{f.elements.kind.value=a.dataset.kind}));function track(action){if(typeof window.gtag==='function')window.gtag('event','efs_interest',{service:action});}document.querySelectorAll('[data-efs-action]').forEach(a=>a.addEventListener('click',()=>track(a.dataset.efsAction)));f.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(f);const subject=d.get('kind')==='academy'?'EFS International Academy Partners':'Fútbol Performance Experience';const body=[subject,...['name','country','org','msg'].map(k=>String(d.get(k)||''))].join('\n\n');track(d.get('kind')+'_email_intent');location.href='mailto:info@elitefutbolscouting.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);});})();</script><script>document.querySelectorAll('a[href="#privacy-info"],a[href="#terms-info"]').forEach(a=>a.addEventListener('click',()=>{document.querySelector(a.getAttribute('href')).open=true}));</script></body>
 </html>
