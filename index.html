@@ -960,6 +960,7 @@ document.querySelectorAll('[data-i18n-html]').forEach((el,i)=>{el.dataset.k='h'+
 document.querySelectorAll('[data-i18n-ph]').forEach((el,i)=>{el.dataset.k='p'+i;ES['p'+i]=el.placeholder});
 function setLang(l){
   currentLang=l;
+  try{sessionStorage.setItem('efs-language',l)}catch(e){}
   document.documentElement.lang=l;
   document.title=META[l].title;
   document.querySelector('meta[name="description"]').setAttribute('content',META[l].desc);
@@ -977,6 +978,7 @@ function setLang(l){
 }
 document.getElementById('btnES').addEventListener('click',()=>setLang('es'));
 document.getElementById('btnEN').addEventListener('click',()=>setLang('en'));
+try{if(sessionStorage.getItem('efs-language')==='en')setLang('en')}catch(e){}
 </script>
 <script>(function(){const f=document.getElementById('efs-institution');if(!f)return;document.querySelectorAll('[data-kind]').forEach(a=>a.addEventListener('click',()=>{f.elements.kind.value=a.dataset.kind}));function track(action){if(typeof window.gtag==='function')window.gtag('event','efs_interest',{service:action});}document.querySelectorAll('[data-efs-action]').forEach(a=>a.addEventListener('click',()=>track(a.dataset.efsAction)));f.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(f);const subject=d.get('kind')==='academy'?'EFS International Academy Partners':'Fútbol Performance Experience';const body=[subject,...['name','email','country','org','msg'].map(k=>String(d.get(k)||''))].join('\n\n');track(d.get('kind')+'_email_intent');location.href='mailto:info@elitefutbolscouting.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);});})();</script><script>document.querySelectorAll('a[href="#privacy-info"],a[href="#terms-info"]').forEach(a=>a.addEventListener('click',()=>{document.querySelector(a.getAttribute('href')).open=true}));</script><script>(function(){const b=document.getElementById('efs-consent');let loaded=false;function load(){if(loaded)return;loaded=true;
 !function(f,b,e,v,n,t,s)
@@ -991,5 +993,5 @@ s.parentNode.insertBefore(t,s)}
 
 fbq('init', '1032014539564472');
 fbq('track', 'PageView');
-}function get(){try{return localStorage.getItem('efs-marketing-consent')}catch(e){return null}}function set(v){try{localStorage.setItem('efs-marketing-consent',v)}catch(e){}b.hidden=true;if(v==='yes'){load();if(window.fbq)fbq('consent','grant')}else if(window.fbq){fbq('consent','revoke')}}const c=get();if(c==='yes')load();else if(c!=='no')b.hidden=false;b.querySelectorAll('[data-choice]').forEach(x=>x.addEventListener('click',()=>set(x.dataset.choice)));document.getElementById('efs-cookie-settings').addEventListener('click',()=>{b.hidden=false});})();</script></body>
+}function get(){try{return localStorage.getItem('efs-marketing-consent')}catch(e){return null}}function set(v){try{localStorage.setItem('efs-marketing-consent',v)}catch(e){}b.hidden=true;if(v==='yes'){load();if(window.fbq)fbq('consent','grant')}else if(window.fbq){fbq('consent','revoke')}}const c=get();if(c==='yes')load();else if(c!=='no')b.hidden=false;b.querySelectorAll('[data-choice]').forEach(x=>x.addEventListener('click',()=>set(x.dataset.choice)));document.getElementById('efs-cookie-settings').addEventListener('click',()=>{b.hidden=false});})();</script><script>if(['#privacy-info','#terms-info'].includes(location.hash)){document.querySelector(location.hash).open=true}</script></body>
 </html>
