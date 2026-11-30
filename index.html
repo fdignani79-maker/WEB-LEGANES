@@ -296,7 +296,7 @@ footer{background:#0d0666;color:#aab4cc;padding:70px 0 0}
   .burger span{width:24px}
 }
 #servicios .club-card{display:flex;flex-direction:column;align-items:center;gap:12px}#servicios .club-card .btn{margin-top:auto}#servicios .h2{margin-bottom:28px}.journey-choices{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}#institution-request form{display:grid;gap:14px}#institution-request label{display:grid;gap:6px}#institution-request input,#institution-request textarea,#institution-request select{width:100%;padding:12px;border:1px solid #aeb8d0;border-radius:8px;background:#fff;color:#172040;font:inherit}#player-request,#institution-request{scroll-margin-top:110px}@media(min-width:1000px){.nav-links{gap:12px}.nav-links a{font-size:13px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1!important;transform:none!important}}#servicios .audience{color:var(--gold-2);font-size:13px;font-weight:600;margin-top:auto}#servicios .club-card .btn{margin-top:8px;white-space:normal;text-align:center}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:4px}section[id]{scroll-margin-top:90px}@media(max-width:1100px){.nav-links a{white-space:normal;text-align:center}.nav-links{padding:80px 20px 30px;overflow-y:auto;gap:20px}}#legal-info{padding:24px 0}#legal-info details{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.15);scroll-margin-top:100px}#legal-info summary{cursor:pointer;color:var(--gold-2)}#legal-info p{margin-top:12px;max-width:850px}#efs-consent{position:fixed;bottom:16px;left:16px;right:16px;max-width:560px;z-index:9999;background:#fff;color:var(--ink);border:1px solid #d5d9e5;border-radius:14px;padding:20px;box-shadow:0 10px 40px #0003}#efs-consent[hidden]{display:none}#efs-consent p{font-size:14px;margin-bottom:12px}#efs-consent button{padding:10px 14px;margin:4px;border:1px solid var(--navy);border-radius:8px;cursor:pointer;background:white;color:var(--navy);font:inherit}#efs-consent button[data-choice="yes"]{background:var(--navy);color:white}#faq details{border-bottom:1px solid #d5d9e5;padding:18px 0}#faq summary{font-weight:600;cursor:pointer}#faq details p{margin-top:12px;max-width:780px}#faq .h2{margin-bottom:20px}</style>
-</head>
+<style>.compact-detail>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px}.compact-detail>summary:after{content:"+";font-size:30px;color:var(--gold)}.compact-detail[open]>summary:after{content:"−"}.compact-detail>summary .h2{margin:0;font-size:clamp(22px,3vw,32px)}.compact-detail>summary::-webkit-details-marker{display:none}.compact-detail>.wrap{padding-top:24px}.section:has(>.wrap>.compact-detail){padding-block:26px}#servicios,#partners,#performance{padding-block:clamp(36px,5vw,64px)}</style></head>
 <body>
 <!-- ================= NAV ================= -->
 <nav class="nav" id="nav">
@@ -392,8 +392,8 @@ footer{background:#0d0666;color:#aab4cc;padding:70px 0 0}
         <div class="kicker" data-i18n="about.k">Organización Internacional de Desarrollo para Futbolistas</div>
         <h2 class="h2" data-i18n="about.t">Impulsamos el desarrollo de futbolistas en España</h2>
         <p class="lead" style="margin-bottom:8px" data-i18n="about.p1">Elite Fútbol Scouting es una organización internacional especializada en el desarrollo integral de futbolistas a través de programas de entrenamiento y competición en España.</p>
-        <p class="lead" style="margin-bottom:8px" data-i18n="about.p2">Diseñamos experiencias personalizadas para jugadores de todo el mundo, trabajando junto a una red de clubes colaboradores para ofrecer el entorno deportivo que mejor se adapta al nivel, la edad y los objetivos de cada futbolista.</p>
-        <p class="lead" data-i18n="about.p3">Nuestro propósito no es simplemente organizar un viaje deportivo, sino acompañar al jugador en una experiencia de crecimiento que combine entrenamiento de alto nivel, competición oficial, desarrollo personal y una visión clara de su futuro dentro del fútbol.</p>
+        
+        
         <div class="check"><div class="ic">✓</div><div data-i18n="about.c1">Entrenamiento con metodología profesional y entrenadores con licencia UEFA</div></div>
         <div class="check"><div class="ic">✓</div><div data-i18n="about.c2">Integración en clubes colaboradores y participación en competiciones oficiales según el programa</div></div>
         <div class="check"><div class="ic">✓</div><div data-i18n="about.c3">Evaluación personalizada, seguimiento continuo e informe final con recomendaciones para el desarrollo del jugador</div></div>
@@ -408,11 +408,11 @@ footer{background:#0d0666;color:#aab4cc;padding:70px 0 0}
 </section>
 
 <!-- ================= POR QUÉ ELEGIRNOS ================= -->
-<section class="section alt" id="porque">
+<section class="section alt" id="porque"><div class="wrap"><details class="compact-detail"><summary><h2 class="h2" data-i18n="why.t">Desarrollamos futbolistas. No solo organizamos programas.</h2></summary>
   <div class="wrap">
     <div class="reveal">
       <div class="kicker" data-i18n="why.k">¿Por qué elegirnos?</div>
-      <h2 class="h2" data-i18n="why.t">Desarrollamos futbolistas. No solo organizamos programas.</h2>
+      
     </div>
     <div class="grid why-grid">
       <div class="why-card reveal">
@@ -441,18 +441,18 @@ footer{background:#0d0666;color:#aab4cc;padding:70px 0 0}
         <p data-i18n="why.5p">Cada jugador recibe un seguimiento personalizado durante el programa y un informe final con recomendaciones para continuar su desarrollo deportivo.</p>
       </div>
     </div>
-    <p class="clubs-quote reveal" data-i18n="why.q">“Cada futbolista tiene un camino diferente. Nuestro trabajo es ayudarle a encontrar el entorno adecuado para desarrollar su máximo potencial.”</p>
+    
     <div class="reveal" style="text-align:center;margin-top:32px"><a href="#metodologia" class="btn btn-navy" data-i18n="why.b">Descubre Cómo Trabajamos</a></div>
   </div>
-</section>
+</details></div></section>
 
 <!-- ================= METODOLOGÍA ================= -->
-<section class="section dark" id="metodologia">
+<section class="section dark" id="metodologia"><div class="wrap"><details class="compact-detail"><summary><h2 class="h2" data-i18n="met.t">Cada jugador sigue un plan de desarrollo personalizado</h2></summary>
   <div class="wrap">
     <div class="reveal">
       <div class="kicker" data-i18n="met.k">Metodología</div>
-      <h2 class="h2" data-i18n="met.t">Cada jugador sigue un plan de desarrollo personalizado</h2>
-      <p class="lead" data-i18n="met.l">Cada futbolista recorre un proceso estructurado diseñado para maximizar su desarrollo deportivo. Desde la evaluación inicial hasta el informe final, acompañamos al jugador en cada etapa de su experiencia en España.</p>
+      
+      
     </div>
     <div class="steps">
       <div class="step reveal"><div class="num">1</div><h3 data-i18n="met.1t">Evaluación Inicial</h3><p data-i18n="met.1p">Analizamos el perfil deportivo, la experiencia, los objetivos y las características del jugador</p></div>
@@ -462,23 +462,23 @@ footer{background:#0d0666;color:#aab4cc;padding:70px 0 0}
       <div class="step reveal"><div class="num">5</div><h3 data-i18n="met.5t">Seguimiento</h3><p data-i18n="met.5p">Evaluación continua del rendimiento y acompañamiento durante toda la estancia</p></div>
       <div class="step reveal"><div class="num">6</div><h3 data-i18n="met.6t">Informe Final y Próximos Pasos</h3><p data-i18n="met.6p">Entrega de un informe personalizado con conclusiones y recomendaciones para continuar el desarrollo del jugador</p></div>
     </div>
-    <p class="clubs-quote reveal" style="color:#c3cbe0" data-i18n="met.q">“No ofrecemos un entrenamiento aislado. Guiamos al futbolista a través de un proceso completo de desarrollo, competición y evaluación profesional.”</p>
+    
     <div class="reveal" style="text-align:center;margin-top:32px"><a href="#clubes" class="btn btn-gold" data-i18n="met.b">Conoce Nuestros Programas</a></div>
   </div>
-</section>
+</details></div></section>
 
 <!-- ================= PROGRAMAS ================= -->
 
 
 <!-- ================= EDUCACIÓN Y VISADO ================= -->
-<section class="section" id="educacion">
+<section class="section" id="educacion"><div class="wrap"><details class="compact-detail"><summary><h2 class="h2" data-i18n="edu.t">Acompañamiento Educativo y Asesoramiento para Visado</h2></summary>
   <div class="wrap">
     <div class="reveal">
       <div class="kicker" data-i18n="edu.k">Documentación, Educación y Visado</div>
-      <h2 class="h2" data-i18n="edu.t">Acompañamiento Educativo y Asesoramiento para Visado</h2>
-      <p class="lead" data-i18n="edu.p1">Sabemos que muchos de nuestros jugadores desean combinar su desarrollo deportivo con su formación académica durante su estancia en España.</p>
+      
+      
       <p class="lead" data-i18n="edu.p2">Por ello, Elite Fútbol Scouting cuenta con un Departamento Educativo que asesora a cada jugador en la búsqueda de la alternativa académica más adecuada según su edad, nivel educativo y objetivos personales.</p>
-      <p class="lead" style="margin-bottom:8px" data-i18n="edu.p3">Nuestro equipo puede ayudar en la gestión y búsqueda de:</p>
+      
       <div class="check"><div class="ic">✓</div><div data-i18n="edu.c1">Colegios</div></div>
       <div class="check"><div class="ic">✓</div><div data-i18n="edu.c2">Institutos</div></div>
       <div class="check"><div class="ic">✓</div><div data-i18n="edu.c3">Universidades</div></div>
@@ -488,7 +488,7 @@ footer{background:#0d0666;color:#aab4cc;padding:70px 0 0}
       <p style="margin-top:16px;padding:16px 20px;border-left:3px solid var(--gold);background:rgba(200,164,88,.08);font-size:14px;color:var(--muted)" data-i18n-html="edu.note"><strong>Importante:</strong> Los servicios de asesoramiento educativo, búsqueda de centros académicos y gestión relacionada con el visado son prestados por un departamento especializado y no están incluidos en el precio de los programas deportivos. Estos servicios se presupuestan de forma independiente según las necesidades de cada jugador.</p>
     </div>
   </div>
-</section>
+</details></div></section>
 
 <!-- ================= FERNANDO DIGNANI ================= -->
 <section class="section" id="director">
@@ -507,11 +507,11 @@ footer{background:#0d0666;color:#aab4cc;padding:70px 0 0}
           <div class="stat"><div class="n">EFS</div><div class="l" style="color:var(--muted)" data-i18n="dir.s3">Director</div></div>
         </div>
         <p class="lead" style="margin-top:0" data-i18n="dir.p1">Con más de 20 años de experiencia en el fútbol profesional, Fernando Dignani ha trabajado junto a futbolistas, clubes e instituciones deportivas en Europa y Sudamérica, especializándose en el desarrollo del rendimiento y la evolución integral del jugador.</p>
-        <p class="lead" style="margin-top:0" data-i18n="dir.p2">Como director de Elite Fútbol Scouting, lidera un proyecto internacional que conecta a futbolistas de todo el mundo con programas de entrenamiento y competición en España, ofreciendo una experiencia personalizada basada en el desarrollo deportivo, el acompañamiento profesional y la excelencia.</p>
-        <p class="lead" style="margin-top:0" data-i18n="dir.p3">Su trayectoria combina experiencia clínica, rendimiento deportivo y gestión de programas internacionales, con un enfoque centrado en el crecimiento de cada jugador dentro y fuera del campo.</p>
+        
+        
         <div class="dir-quote" data-i18n="dir.q">“No buscamos un club para todos los jugadores. Buscamos el entorno adecuado para cada futbolista.”</div>
-        <h3 style="font-family:var(--display);font-style:italic;font-weight:700;font-size:22px;color:var(--navy);margin:24px 0 8px" data-i18n="dir.mt">Nuestra Misión</h3>
-        <p class="lead" style="margin-top:0" data-i18n="dir.mp">Nuestra misión es ofrecer programas internacionales de desarrollo que permitan a cada futbolista vivir una experiencia real de entrenamiento y competición en España, acompañado por un equipo profesional comprometido con su crecimiento deportivo y personal.</p>
+        
+        
         <div style="margin-top:24px"><a href="https://fernandodignani.com.ar" target="_blank" rel="noopener" class="btn btn-navy" data-i18n="dir.b">Conoce Nuestra Historia</a></div>
       </div>
     </div>
@@ -993,5 +993,5 @@ s.parentNode.insertBefore(t,s)}
 
 fbq('init', '1032014539564472');
 fbq('track', 'PageView');
-}function get(){try{return localStorage.getItem('efs-marketing-consent')}catch(e){return null}}function set(v){try{localStorage.setItem('efs-marketing-consent',v)}catch(e){}b.hidden=true;if(v==='yes'){load();if(window.fbq)fbq('consent','grant')}else if(window.fbq){fbq('consent','revoke')}}const c=get();if(c==='yes')load();else if(c!=='no')b.hidden=false;b.querySelectorAll('[data-choice]').forEach(x=>x.addEventListener('click',()=>set(x.dataset.choice)));document.getElementById('efs-cookie-settings').addEventListener('click',()=>{b.hidden=false});})();</script><script>if(['#privacy-info','#terms-info'].includes(location.hash)){document.querySelector(location.hash).open=true}</script></body>
+}function get(){try{return localStorage.getItem('efs-marketing-consent')}catch(e){return null}}function set(v){try{localStorage.setItem('efs-marketing-consent',v)}catch(e){}b.hidden=true;if(v==='yes'){load();if(window.fbq)fbq('consent','grant')}else if(window.fbq){fbq('consent','revoke')}}const c=get();if(c==='yes')load();else if(c!=='no')b.hidden=false;b.querySelectorAll('[data-choice]').forEach(x=>x.addEventListener('click',()=>set(x.dataset.choice)));document.getElementById('efs-cookie-settings').addEventListener('click',()=>{b.hidden=false});})();</script><script>if(['#privacy-info','#terms-info'].includes(location.hash)){document.querySelector(location.hash).open=true}</script><script>function openCompact(){const el=document.getElementById(location.hash.slice(1));const d=el?.querySelector('.compact-detail');if(d)d.open=true}window.addEventListener('hashchange',openCompact);openCompact()</script></body>
 </html>
